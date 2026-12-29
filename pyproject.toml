@@ -39,9 +39,9 @@ include = ["factcircuit*", "newsverify*"]
 newsverify = ["data/*.json"]
 
 [project.urls]
-Homepage = "https://github.com/superwesleyhys-ux/factcircuit"
-Repository = "https://github.com/superwesleyhys-ux/factcircuit"
-Issues = "https://github.com/superwesleyhys-ux/factcircuit/issues"
+Homepage = "https://github.com/LaurenteMJ/claim-ledger"
+Repository = "https://github.com/LaurenteMJ/claim-ledger"
+Issues = "https://github.com/LaurenteMJ/claim-ledger/issues"
 
 [tool.ruff]
 line-length = 120
